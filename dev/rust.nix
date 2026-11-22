@@ -35,7 +35,7 @@
     rustflags = [
       # (Nightly) Make the current crate share its generic instantiations
       "-Zshare-generics=y",
-      "-Z", "threads=8",
+      "-Zunstable-options", "--jobs-frontend=4",
       "-C", "link-arg=-fuse-ld=mold",
     ]
   '';
