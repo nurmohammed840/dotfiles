@@ -65,6 +65,8 @@
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [];
 
+  # programs.nix-ld.enable = true;
+
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;
@@ -141,7 +143,7 @@
   nix.gc = {
     automatic = true;
     dates = "monthly";
-    options = "--delete-older-than 30d";
+    options = "--delete-older-than 60d";
   };
   nix.settings = {
     experimental-features = [
